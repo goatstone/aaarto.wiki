@@ -1,4 +1,4 @@
-
+https://defiguide.org/opensea/
 work with wallets
 
 describe user journey
